@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pęknięcie Rzeczywistości | Urban Fantasy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        .crack { background: linear-gradient(90deg, #f59e0b, #c026d3, #f59e0b); -webkit-background-clip: text; color: transparent; animation: crack 4s linear infinite; }
+        @keyframes crack { 0% { background-position: 0% 50%; } 100% { background-position: 200% 50%; } }
+        .hero-bg { background-image: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), url('tlo.jpg'); background-size: cover; background-position: center; }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100 font-sans">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 w-full bg-zinc-900/90 backdrop-blur-md z-50 border-b border-amber-500/30">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-widest crack">PĘKNIĘCIE RZECZYWISTOŚCI</div>
+            <div class="hidden md:flex gap-8 text-sm uppercase tracking-widest">
+                <a href="#o-ksiazce" class="hover:text-amber-400 transition">O książce</a>
+                <a href="#swiat" class="hover:text-amber-400 transition">Świat</a>
+                <a href="#bohaterowie" class="hover:text-amber-400 transition">Bohaterowie</a>
+                <a href="#fragment" class="hover:text-amber-400 transition">Fragment</a>
+                <a href="#newsletter" class="hover:text-amber-400 transition">Newsletter</a>
+            </div>
+            <a href="#newsletter" class="bg-amber-500 hover:bg-amber-600 px-6 py-3 rounded-full text-sm font-semibold transition">DOŁĄCZ DO LISTY</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h1 class="text-6xl md:text-7xl font-bold leading-none mb-6">Pęknięcie<br>Rzeczywistości</h1>
+                <p class="text-2xl text-amber-300 mb-8">Sto lat temu rzeczywistość pękła.<br>Dziś magia i technologia idą na wojnę.</p>
+                <div class="flex gap-4">
+                    <a href="#fragment" class="bg-white text-zinc-950 px-8 py-4 rounded-full font-semibold hover:scale-105 transition">Czytaj pierwszy rozdział za darmo</a>
+                    <a href="#newsletter" class="border border-amber-400 px-8 py-4 rounded-full font-semibold hover:bg-amber-400/10 transition">Już wkrótce – zapisz się</a>
+                </div>
+                <p class="mt-8 text-sm text-zinc-400">Tom 1 • Urban fantasy • Nadchodząca premiera 2026</p>
+            </div>
+            <div class="flex justify-center">
+                <img src="okladka.png" alt="Okładka Pęknięcie Rzeczywistości" class="rounded-2xl shadow-2xl shadow-amber-500/50 max-w-md border border-amber-400/30">
+            </div>
+        </div>
+    </section>
+
+    <!-- O KSIĄŻCE -->
+    <section id="o-ksiazce" class="py-24 bg-zinc-900">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-8">O książce</h2>
+            <p class="text-lg leading-relaxed text-zinc-300">
+                Sto lat temu w Starym Świecie doszło do katastrofy – pęknięcia rzeczywistości, którego nie da się zamknąć. 
+                Przez szczelinę wdarł się Nowy Świat: kamery, radiowozy, MSO i zimna stal. 
+                Dzisiaj profesor Lyron Młot uczy magii w Gilimont, a jego student Oslando Ortich przynosi teorię, która zbyt dokładnie pasuje do prawdy.
+            </p>
+            <p class="text-lg leading-relaxed text-zinc-300 mt-6">
+                Ucieczka przed tajną służbą, ukrywanie się u druidów, pociąg, który raz na kilka tygodni łączy oba światy… 
+                i rodzinna tajemnica, która może rozpętać wojnę światów.
+            </p>
+            <div class="mt-12 grid grid-cols-3 gap-6 text-sm">
+                <div class="bg-zinc-800 p-6 rounded-xl">Magia + technologia</div>
+                <div class="bg-zinc-800 p-6 rounded-xl">Dwa światy, jeden pociąg</div>
+                <div class="bg-zinc-800 p-6 rounded-xl">Cyniczny profesor i młody geniusz</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ŚWIAT -->
+    <section id="swiat" class="py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">Dwa światy. Jedno pęknięcie.</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-zinc-900 p-10 rounded-3xl border border-purple-500/30">
+                    <h3 class="text-3xl font-bold text-purple-400 mb-6">Stary Świat</h3>
+                    <ul class="space-y-4 text-zinc-300">
+                        <li>✔ Elfy, gnomy, druidzi</li>
+                        <li>✔ Uniwersytet Fafonii</li>
+                        <li>✔ Czysta, dzika magia</li>
+                        <li>✔ Puste, zarośnięte miasta</li>
+                    </ul>
+                </div>
+                <div class="bg-zinc-900 p-10 rounded-3xl border border-amber-500/30">
+                    <h3 class="text-3xl font-bold text-amber-400 mb-6">Nowy Świat</h3>
+                    <ul class="space-y-4 text-zinc-300">
+                        <li>✔ Gilimont – miasto kamer</li>
+                        <li>✔ MSO – brutalna służba</li>
+                        <li>✔ Pociąg-portał co kilka tygodni</li>
+                        <li>✔ Magia musi się ukrywać</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOHATEROWIE -->
+    <section id="bohaterowie" class="py-24 bg-zinc-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">Poznaj bohaterów</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-zinc-800 rounded-2xl overflow-hidden">
+                    <div class="h-80 bg-[url('lyron.png')] bg-cover"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold">Lyron Młot</h3>
+                        <p class="text-amber-400">Cyniczny profesor, świadek Pęknięcia sprzed 100 lat. Pije wódkę z termosu i ma za dużo wspomnień.</p>
+                    </div>
+                </div>
+                <div class="bg-zinc-800 rounded-2xl overflow-hidden">
+                    <div class="h-80 bg-[url('https://picsum.photos/id/201/600/400')] bg-cover"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold">Oslando Ortich</h3>
+                        <p class="text-purple-400">Młody student z dredami. Wie rzeczy, których nie powinien wiedzieć. Wnuk człowieka, który spowodował pęknięcie.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FRAGMENT -->
+    <section id="fragment" class="py-24">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Pierwszy rozdział – za darmo</h2>
+            <div class="bg-zinc-900 p-10 rounded-3xl prose prose-invert max-w-none">
+                <p class="italic">„Zatem… — Profesor Lyron podniósł głos ponad szmer rozmów — …jak zapewne pamiętacie z poprzednich zajęć, sto lat temu miało miejsce wydarzenie, którego do dziś nie potrafimy wyjaśnić.”</p>
+                <!-- możesz wkleić więcej tekstu z rozdziału 1 -->
+            </div>
+            <div class="text-center mt-10">
+                <a href="https://twoj-link-do-pdf.pl" target="_blank" 
+                   class="inline-block bg-gradient-to-r from-amber-500 to-purple-500 px-10 py-5 rounded-full text-xl font-bold hover:scale-105 transition">
+                    Pobierz cały pierwszy rozdział (PDF)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section id="newsletter" class="py-24 bg-gradient-to-b from-zinc-900 to-black">
+        <div class="max-w-md mx-auto text-center px-6">
+            <h2 class="text-4xl font-bold mb-6">Bądź pierwszy</h2>
+            <p class="text-zinc-400 mb-8">Zapisz się na newsletter – dostaniesz fragmenty, newsy o premierze i dostęp do materiałów zza kulis (m.in. mapy światów i stare notatki Lyrona).</p>
+            <form class="space-y-4">
+                <input type="email" placeholder="Twój e-mail" class="w-full bg-zinc-800 border border-zinc-700 rounded-full px-6 py-4 focus:outline-none focus:border-amber-400">
+                <button type="submit" class="w-full bg-white text-zinc-950 font-semibold py-4 rounded-full hover:bg-amber-400 transition">Zapisz mnie</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-12 border-t border-zinc-800">
+        <div class="max-w-7xl mx-auto px-6 text-center text-sm text-zinc-500">
+            <p>© 2026 Pęknięcie Rzeczywistości • Wszystkie prawa zastrzeżone</p>
+            <div class="flex justify-center gap-6 mt-6">
+                <a href="#" class="hover:text-white"><i class="fab fa-instagram text-2xl"></i></a>
+                <a href="#" class="hover:text-white"><i class="fab fa-facebook text-2xl"></i></a>
+                <a href="#" class="hover:text-white"><i class="fab fa-tiktok text-2xl"></i></a>
+            </div>
+            <p class="mt-8">Autor: Atoshi</p>
+        </div>
+    </footer>
+
+</body>
+</html>
